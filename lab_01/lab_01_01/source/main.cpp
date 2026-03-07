@@ -8,7 +8,7 @@ using namespace std;
 int main() {
 	int n;
 	if (!(cin >> n) || n < 7 || n > 30) {
-		cout << "n is wromg" << endl;
+		cout << "n is wrong" << endl;
 		return 0;
 	}
 	
